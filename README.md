@@ -37,6 +37,8 @@ Pico GPIO pin ────── Button leg 1
                      Button leg 2 ────── Pico GND pin
 ```
 
+![Layout](Layout.png)
+
 ## Toolchain Setup
 
 ### Arch Linux
